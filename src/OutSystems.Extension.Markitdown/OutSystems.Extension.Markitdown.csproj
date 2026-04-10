@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>OutSystems.Extension.Markitdown</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="resources\Markitdown_icon.png" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="OutSystems.ExternalLibraries.SDK" Version="1.5.0" />
+    <PackageReference Include="ElBruno.MarkItDotNet" Version="0.3.1" />
+    <PackageReference Include="ElBruno.MarkItDotNet.Excel" Version="0.3.1" />
+    <PackageReference Include="ElBruno.MarkItDotNet.PowerPoint" Version="0.3.1" />
+  </ItemGroup>
+
+</Project>
